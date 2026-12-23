@@ -163,7 +163,7 @@ Source: [frontend-roadmap](https://github.com/undemorbe/frontend-roadmap)
 
 - [Barber Booker](https://github.com/undemorbe/barber_booker): the Arys booking app, three roles in one Flutter codebase on Firebase
 - [backend-roadmap](https://undemorbe.github.io/backend-roadmap/): my Go backend course drawn as a metro map, 19 stations with tests and labs
-- [Portfolio](https://undemorbe.github.io/Portfolio/): one set of data in three styles, [metro](https://undemorbe.github.io/Portfolio/), [avant-garde](https://undemorbe.github.io/Portfolio/avant/) and [shelf](https://undemorbe.github.io/Portfolio/shelf/), RU/EN, with 3D from my own path tracer
+- [Portfolio](https://undemorbe.github.io/Portfolio/): one set of data in three styles, [avant-garde](https://undemorbe.github.io/Portfolio/), [metro](https://undemorbe.github.io/Portfolio/metro/) and [shelf](https://undemorbe.github.io/Portfolio/shelf/), RU/EN, with 3D from my own path tracer
 - [ruAI](https://undemorbe.github.io/ruAI/): landing page of 14,000 particles, streaming chat and checkout for an AI service
 - [Via Italia](https://undemorbe.github.io/italiano/): interactive Italian textbook from A0 to B2 with spaced repetition and speech
 - [disco-elysium-gm-helper](https://github.com/undemorbe/disco-elysium-gm-helper): game master's companion for a tabletop campaign, vanilla JS with a drag-and-drop evidence board
