@@ -8,7 +8,6 @@
   <a href="https://t.me/undemorbe"><img src="https://img.shields.io/badge/Telegram-@undemorbe-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://www.linkedin.com/in/stankov-boris"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:stankovb08@gmail.com"><img src="https://img.shields.io/badge/stankovb08@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://undemorbe.github.io/Portfolio/resume/Boris-Stankov-Flutter-EN.pdf"><img src="https://img.shields.io/badge/Resume-PDF-555?style=flat-square" alt="Resume"></a>
 </p>
 
 Flutter developer from Saint Petersburg, co-CEO of the IT studio [Milo Visual Lab](https://undemorbe.github.io/milostudio/), studying Mobile & Network Technologies at ITMO.
